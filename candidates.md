@@ -1,6 +1,6 @@
 # Candidates and scoring
 
-Scored 0-20 against the judge brief (on-subject, laugh/impact, freshness, specificity, timing).
+Scored 0-20 against the judge brief (one-sentence dev horror, real nightmare named, scare lands, dread, memorability).
 
 - [19/20] **(chosen)** She deleted the test database, watched production stop responding, and realized the only backup was a screenshot in the incident channel.
 - [18/20] At 2 a.m. the migration finished, the dashboard went green, and then the on-call phone rang with a number that was our own production server.
